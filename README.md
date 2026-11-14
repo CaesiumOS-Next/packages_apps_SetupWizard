@@ -23,7 +23,6 @@ needed classes. To do this:
    `system_libs/` with the jars Gradle expects:
    - `framework.jar`
    - `framework-location.jar`
-   - `org.lineageos.platform.internal.jar`
    - `PartnerConfig.jar`, `PartnerConfig-kt.jar`
    - `SettingsLib.jar`
    - `setupcompat.jar`, `setupcompat-kt.jar`, `setupcompat-R.jar`
